@@ -16,7 +16,6 @@ const Login = () => {
 
     const [form, setForm] = useState(initialForm);
 
-    // 🔐 LOGIN
     const handleLogin = async (e) => {
         e.preventDefault();
 
@@ -42,7 +41,6 @@ const Login = () => {
         }
     };
 
-    // 🆕 REGISTER
     const handleRegister = async (e) => {
         e.preventDefault();
 
@@ -108,7 +106,6 @@ const Login = () => {
                     : "New user? Register here"}
             </p>
 
-            {/* 💥 SUCCESS MESSAGE UI */}
             {successMsg && (
                 <div
                     style={{
