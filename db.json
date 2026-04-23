@@ -1,38 +1,125 @@
 {
-  "rooms": [
-    {
-      "id": "1",
-      "type": "Deluxe",
-      "price": 250,
-      "features": [
-        "AC",
-        "WiFi",
-        "TV"
-      ],
-      "available": true
-    },
-    {
-      "id": "2",
-      "type": "Standard",
-      "price": 120,
-      "features": [
-        "WiFi"
-      ],
-      "available": true
-    },
-    {
-      "id": "3",
-      "type": "Suite",
-      "price": 400,
-      "features": [
-        "AC",
-        "WiFi",
-        "TV",
-        "Mini Bar"
-      ],
-      "available": false
-    }
-  ],
+ "rooms": [
+  {
+    "id": "1",
+    "type": "Deluxe",
+    "price": 250,
+    "features": [
+      "AC",
+      "WiFi",
+      "TV"
+    ],
+    "available": true,
+    "image": "https://source.unsplash.com/600x400/?luxury-hotel-room"
+  },
+  {
+    "id": "2",
+    "type": "Standard",
+    "price": 120,
+    "features": [
+      "WiFi"
+    ],
+    "available": true,
+    "image": "https://source.unsplash.com/600x400/?hotel-room"
+  },
+  {
+    "id": "3",
+    "type": "Suite",
+    "price": 400,
+    "features": [
+      "AC",
+      "WiFi",
+      "TV",
+      "Mini Bar"
+    ],
+    "available": false,
+    "image": "https://source.unsplash.com/600x400/?suite-room"
+  },
+  {
+    "id": "4",
+    "type": "Economy",
+    "price": 80,
+    "features": [
+      "WiFi"
+    ],
+    "available": true,
+    "image": "https://source.unsplash.com/600x400/?small-hotel-room"
+  },
+  {
+    "id": "5",
+    "type": "Presidential",
+    "price": 800,
+    "features": [
+      "AC",
+      "WiFi",
+      "TV",
+      "Mini Bar",
+      "Balcony"
+    ],
+    "available": false,
+    "image": "https://source.unsplash.com/600x400/?luxury-suite"
+  },
+  {
+    "id": "6",
+    "type": "Family",
+    "price": 300,
+    "features": [
+      "AC",
+      "WiFi",
+      "TV"
+    ],
+    "available": true,
+    "image": "https://source.unsplash.com/600x400/?family-hotel-room"
+  },
+  {
+    "id": "7",
+    "type": "Single",
+    "price": 100,
+    "features": [
+      "WiFi"
+    ],
+    "available": true,
+    "image": "https://source.unsplash.com/600x400/?single-bed-hotel"
+  },
+  {
+    "id": "8",
+    "type": "Double",
+    "price": 180,
+    "features": [
+      "AC",
+      "WiFi",
+      "TV"
+    ],
+    "available": false,
+    "image": "https://source.unsplash.com/600x400/?double-bed-room"
+  },
+  {
+    "id": "9",
+    "type": "Executive",
+    "price": 350,
+    "features": [
+      "AC",
+      "WiFi",
+      "TV",
+      "Work Desk"
+    ],
+    "available": true,
+    "image": "https://source.unsplash.com/600x400/?hotel-suite-office"
+  },
+  {
+    "id": "10",
+    "type": "Honeymoon",
+    "price": 500,
+    "features": [
+      "AC",
+      "WiFi",
+      "TV",
+      "Jacuzzi"
+    ],
+    "available": true,
+    "image": "https://source.unsplash.com/600x400/?honeymoon-suite"
+  }
+],
   "reservations": [
     {
       "id": "1",

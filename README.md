@@ -1,16 +1,54 @@
-# React + Vite
+# 🏨 Hotel Management System (React + Redux + JSON Server)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple hotel management system built using React, Redux, Redux Thunk, React Router, Bootstrap, and JSON Server.  
+This project allows users to browse rooms, make reservations, and manage bookings with authentication.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+### 🛏️ Room Management
+- View list of available rooms
+- Room details display
+- Filter and sort rooms (type, availability, features)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 📅 Reservation System
+- Create reservations
+- View all reservations
+- Update reservation status
+- Cancel reservations
+- Connected with backend (JSON Server)
 
-## Expanding the ESLint configuration
+### 🔐 Authentication
+- User login system
+- User registration
+- Protected routes using `PrivateRoute`
+- Logout functionality
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🎨 UI/UX
+- Bootstrap-based responsive design
+- Clean and modern interface
+- Navbar navigation system
+
+---
+
+## 🛠️ Tech Stack
+
+- React JS
+- Redux
+- Redux Thunk
+- React Router DOM
+- Bootstrap
+- JSON Server (Mock Backend)
+- Axios
+
+---
+
+## 📁 Screenshot 
+
+
+![img1](image.png)
+
+![img2](image-1.png)
+
+

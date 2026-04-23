@@ -32,7 +32,6 @@ const ReservationForm = () => {
             payload: res.data
         });
 
-        // 🔥 RESET FORM (THIS WAS MISSING)
         setForm(initialState);
 
         alert("Reservation created!");

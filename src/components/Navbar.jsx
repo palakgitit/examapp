@@ -14,7 +14,7 @@ const Navbar = () => {
                 🏨 HotelSys
             </Link>
 
-            {/* Mobile toggle */}
+           
             <button
                 className="navbar-toggler"
                 type="button"
@@ -24,10 +24,10 @@ const Navbar = () => {
                 <span className="navbar-toggler-icon"></span>
             </button>
 
-            {/* Links */}
+       
             <div className="collapse navbar-collapse" id="navbarContent">
 
-                {/* Left links */}
+               
                 <ul className="navbar-nav me-auto mb-2 mb-lg-0">
 
                     <li className="nav-item">
@@ -50,7 +50,7 @@ const Navbar = () => {
 
                 </ul>
 
-                {/* Right auth section */}
+               
                 <div className="d-flex align-items-center gap-2">
 
                     {user && (
